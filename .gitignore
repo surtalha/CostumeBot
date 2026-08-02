@@ -1,0 +1,30 @@
+# Visual Studio files
+.vs/
+*.user
+*.aps
+*.VC.db
+*.VC.opendb
+*.suo
+*.userosv
+*.sln.docstates
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+Release_DLL/
+Release_EXE/
+CostumeE.B2A34F50/
+
+# Compiled files
+*.obj
+*.pch
+*.idb
+*.pdb
+*.ilk
+*.tlog
+*.log
+
+# Temporary and local config
+imgui.ini
